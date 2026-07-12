@@ -1,0 +1,128 @@
+<div id="login-screen">…your space-themed login form…</div>
+
+<div id="main-site" style="display:none;">
+    <!-- Your SPACE JOURNEY header and all the planet sections go here -->
+</div><script>
+document.querySelector(".login-box").addEventListener("submit", e => {
+    e.preventDefault();
+    document.getElementById("login-screen").style.display = "none";
+    document.getElementById("main-site").style.display = "block";
+
+</script><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Journey</title>
+  <style>
+    body{
+      margin:0;
+      font-family:Segoe UI,sans-serif;
+      color:#fff;
+      background:radial-gradient(circle at top,#1a237e,#000);
+      overflow-x:hidden;
+    }
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      background-image:
+        radial-gradient(2px 2px at 20% 30%,#fff,transparent),
+        radial-gradient(1px 1px at 70% 20%,#fff,transparent),
+        radial-gradient(2px 2px at 40% 80%,#fff,transparent),
+        radial-gradient(1px 1px at 90% 60%,#fff,transparent);
+      pointer-events:none;
+    }
+    header{
+      text-align:center;
+      padding:60px 20px;
+    }
+    h1{
+      font-size:4rem;
+      letter-spacing:6px;
+      margin:0;
+    }
+    .planet{
+      max-width:900px;
+      margin:30px auto;
+      padding:25px;
+      border-radius:20px;
+      background:rgba(255,255,255,.08);
+      backdrop-filter:blur(6px);
+      box-shadow:0 0 20px rgba(255,255,255,.1);
+    }
+    .planet h2{margin-top:0;color:#ffd54f;}
+    ul{padding-left:20px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1><strong>SPACE JOURNEY</strong></h1>
+    <p>Explore the wonders of our Solar System.</p>
+  </header>
+
+  <div class="planet"><h2>Mercury</h2><ul>
+    <li>Mercury is the closest planet to the Sun.</li>
+    <li>It is the smallest planet.</li>
+    <li>Its surface is covered with craters.</li>
+    <li>A year lasts only 88 Earth days.</li>
+    <li>It has almost no atmosphere.</li>
+  </ul></div>
+
+  <div class="planet"><h2>Venus</h2><ul>
+    <li>Venus is similar in size to Earth.</li>
+    <li>It has a dense carbon dioxide atmosphere.</li>
+    <li>It is the hottest planet.</li>
+    <li>Venus rotates very slowly.</li>
+    <li>Thick clouds cover the surface.</li>
+  </ul></div>
+
+  <div class="planet"><h2>Earth</h2><ul>
+    <li>Earth is our home world.</li>
+    <li>It supports abundant life.</li>
+    <li>Most of its surface is water.</li>
+    <li>It has one natural moon.</li>
+    <li>Its atmosphere protects living things.</li>
+  </ul></div>
+
+  <div class="planet"><h2>Mars</h2><ul>
+    <li>Mars is called the Red Planet.</li>
+    <li>It has two small moons.</li>
+    <li>The largest volcano is found there.</li>
+    <li>Scientists study it for signs of life.</li>
+    <li>Its climate is cold and dry.</li>
+  </ul></div>
+
+  <div class="planet"><h2>Jupiter</h2><ul>
+    <li>Jupiter is the largest planet.</li>
+    <li>It is a gas giant.</li>
+    <li>The Great Red Spot is a giant storm.</li>
+    <li>It has many moons.</li>
+    <li>Its magnetic field is immense.</li>
+  </ul></div>
+
+  <div class="planet"><h2>Saturn</h2><ul>
+    <li>Saturn is famous for its rings.</li>
+    <li>It is mostly hydrogen and helium.</li>
+    <li>It is the second-largest planet.</li>
+    <li>Its rings are made of ice and rock.</li>
+    <li>Saturn has dozens of moons.</li>
+  </ul></div>
+
+  <div class="planet"><h2>Uranus</h2><ul>
+    <li>Uranus is an ice giant.</li>
+    <li>It rotates on its side.</li>
+    <li>Its color is blue-green.</li>
+    <li>It has faint rings.</li>
+    <li>It is extremely cold.</li>
+  </ul></div>
+
+  <div class="planet"><h2>Neptune</h2><ul>
+    <li>Neptune is the farthest planet from the Sun.</li>
+    <li>It is a deep blue ice giant.</li>
+    <li>It has very strong winds.</li>
+    <li>Neptune has several moons.</li>
+    <li>A year there lasts 165 Earth years.</li>
+  </ul></div>
+</body>
+</html>
